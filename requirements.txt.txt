@@ -1,7 +1,0 @@
-streamlit
-huggingface_hub>=0.21.0
-transformers
-torch
-scikit-learn
-nltk
-
